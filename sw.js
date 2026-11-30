@@ -15,7 +15,8 @@ const STATIC_FILES = [
     './translations-es.js',
     './translations-pt.js',
     './translations-sw.js',
-    './translations-cs.js'
+    './translations-cs.js',
+    './translations-de.js'
 ];
 
 // Install event - cache static files with validation (but don't activate yet)
